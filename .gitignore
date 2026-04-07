@@ -1,0 +1,7 @@
+node_modules/
+dist/
+export/
+*.fig
+*.pdf
+Ámbar_Community_Project.zip
+scene-thumbnail.png
